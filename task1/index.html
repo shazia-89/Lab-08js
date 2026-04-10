@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flyweight Forest</title>
+</head>
+<body>
+
+<h2>Forest (Flyweight Pattern)</h2>
+<canvas id="forestCanvas" width="800" height="600"></canvas>
+
+<script type="module">
+import { ForestRenderer } from "./forest/ForestRenderer.js";
+
+const forest = new ForestRenderer("forestCanvas");
+
+forest.generateForest(10000);
+
+const stats = forest.render();
+
+console.log("Stats:", stats);
+</script>
+
+</body>
+</html>
